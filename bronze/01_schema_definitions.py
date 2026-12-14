@@ -1,5 +1,5 @@
 # Databricks notebook source
-# MAGIC %fs ls "/Volumes/finlake/landing/raw_files"
+display(dbutils.fs.ls("/Volumes/finlake/landing/raw_files"))
 
 # COMMAND ----------
 
