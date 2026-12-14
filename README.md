@@ -49,7 +49,6 @@ The objective is to build a unified data platform that transforms these fragment
 
 ![alt text](<architecture.png>)
 
-```
 
 | Layer | Responsibility |
 |---|---|
@@ -156,6 +155,7 @@ finlake360/
 ├── docs/
 ├── databricks.yml
 └── .github/workflows/
+
 ```
 
 ## Implementation Roadmap
