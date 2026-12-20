@@ -1,4 +1,8 @@
 # Databricks notebook source
+# /// script
+# [tool.databricks.environment]
+# environment_version = "6"
+# ///
 # MAGIC %md
 # MAGIC This notebook ingests the trasaction data into the bronze delta table
 
@@ -121,4 +125,5 @@ ingest_transaction_data()
 # MAGIC SELECT * FROM finlake.bronze.transactions; 
 
 # COMMAND ----------
+
 
